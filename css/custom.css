@@ -1,9 +1,9 @@
 :root {
   /* Background color */
-  --color-bg: #cfceca;
+  --color-bg: #eec729;
 
   /* Header background color */
-  --color-head-bg: #625e5c;
+  --color-head-bg: #69e2ef;
 
   /* Logotype */
   --color-logotype-bg: #2a2828;
@@ -16,7 +16,7 @@
   --color-link-bg: #78766e;
   --color-link-hover: #fff;
   --color-link-active: #99958f;
-  --border-radius-links: 1px;
+  --border-radius-links: 50px;
 
   /* Headlines (size)*/
   --font-h1-size: 1rem;
